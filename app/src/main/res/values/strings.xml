@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">RaithaVarta</string>
+    <string name="search_hint">Search tips...</string>
+    <string name="farming_categories_desc">Farming categories</string>
+</resources>
